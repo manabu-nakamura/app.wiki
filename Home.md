@@ -5,10 +5,6 @@
 <!--    <item name="android:windowLightNavigationBar">?isLightTheme</item>-->
 </style>
 ```
-Android 12L (32)
+Android 12L (32) and Android 15 (35)
 
-
-
-Android 15 (35)
-![](https://github.com/manabu-nakamura/app/docs/s2.png)
-<img src="https://github.com/manabu-nakamura/app/docs/s2.png" width="20%">
+<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s5.png" width="20%"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%">
