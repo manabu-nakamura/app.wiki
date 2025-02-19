@@ -1,4 +1,4 @@
-`android:windowLightNavigationBar` is not set in https://github.com/manabu-nakamura/app/blob/master/editor/src/main/res/values/themes.xml:
+- `android:windowLightNavigationBar` is not set in https://github.com/manabu-nakamura/app/blob/master/editor/src/main/res/values/themes.xml:
 ```xml
 <style name="ThemeOverlay.App.BottomSheetDialog" parent="ThemeOverlay.Material3.BottomSheetDialog">
     ...
