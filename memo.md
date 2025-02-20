@@ -10,7 +10,7 @@
 ```java
 EdgeToEdge.enable(this);
 ```
-<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s11.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png" width="20%">
+<a href="https://github.com/manabu-nakamura/app/blob/master/docs/s11.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s11.png" width="20%"></a>-><a href="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png" width="20%"></a>
 
 x->`EdgeToEdge.enable(this)`
 - edge-to-edge
@@ -20,7 +20,7 @@ if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
     getWindow().setNavigationBarContrastEnforced(false);
 }
 ```
-<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s1.png" width="20%">
+<a href="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png" width="20%"></a>-><a href="https://github.com/manabu-nakamura/app/blob/master/docs/s1.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s1.png" width="20%"></a>
 
 x->`getWindow().setNavigationBarContrastEnforced(false)`
 
@@ -38,7 +38,7 @@ https://issuetracker.google.com/issues/326356902
     <item name="android:navigationBarColor">@android:color/transparent</item>
 </style>
 ```
-<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s9.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%">
+<a href="https://github.com/manabu-nakamura/app/blob/master/docs/s9.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s9.png" width="20%"></a>-><a href="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%"></a>
 
 x->`<item name="android:enforceNavigationBarContrast">false</item>`
 
@@ -57,7 +57,7 @@ x->`<item name="android:enforceNavigationBarContrast">false</item>`
     <item name="paddingBottomSystemWindowInsets">false</item>
 </style>
 ```
-<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s6.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s5.png" width="20%">
+<a href="https://github.com/manabu-nakamura/app/blob/master/docs/s6.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s6.png" width="20%"></a>-><a href="https://github.com/manabu-nakamura/app/blob/master/docs/s5.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s5.png" width="20%"></a>
 
 x->`<item name="paddingBottomSystemWindowInsets">false</item>`
 
@@ -71,7 +71,7 @@ x->`<item name="paddingBottomSystemWindowInsets">false</item>`
     <item name="android:navigationBarColor">@android:color/transparent</item>
 </style>
 ```
-<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s7.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%">
+<a href="https://github.com/manabu-nakamura/app/blob/master/docs/s7.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s7.png" width="20%"></a>-><a href="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%"></a>
 
 x->`<item name="android:navigationBarColor">@android:color/transparent</item>`
 
@@ -88,6 +88,6 @@ https://github.com/material-components/material-components-android/blob/master/d
     <item name="android:windowLightNavigationBar">?isLightTheme</item>
 </style>
 ```
-<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s8.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%">
+<a href="https://github.com/manabu-nakamura/app/blob/master/docs/s8.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s8.png" width="20%"></a>-><a href="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%"></a>
 
 x->`<item name="android:windowLightNavigationBar">?isLightTheme</item>`
