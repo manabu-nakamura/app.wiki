@@ -1,5 +1,5 @@
 > [!CAUTION]
-> The Screenshots were taken on Android 13.
+> The screenshots were taken on Android 13.
 >
 > https://issuetracker.google.com/issues/295296005
 > 
