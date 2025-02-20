@@ -1,9 +1,18 @@
 > [!CAUTION]
+> The Screenshots were taken on Android 13.
+>
 > https://issuetracker.google.com/issues/295296005
 > 
 > https://developer.android.com/about/versions/15/behavior-changes-15
 
-https://github.com/manabu-nakamura/app/blob/master/editor/src/main/java/com/github/manabu_nakamura/editor/MainActivity.java:
+🟥https://github.com/manabu-nakamura/app/blob/master/editor/src/main/java/com/github/manabu_nakamura/editor/MainActivity.java:
+- edge-to-edge
+```java
+EdgeToEdge.enable(this);
+```
+<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s11.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png" width="20%">
+
+x->`EdgeToEdge.enable(this)`
 - edge-to-edge
 ```java
 EdgeToEdge.enable(this);
@@ -11,11 +20,13 @@ if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
     getWindow().setNavigationBarContrastEnforced(false);
 }
 ```
-`getWindow().setNavigationBarContrastEnforced(false)` and not:
+<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s1.png" width="20%">
 
-<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s1.png" width="20%"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png" width="20%">
+x->`getWindow().setNavigationBarContrastEnforced(false)`
 
-https://github.com/manabu-nakamura/app/blob/master/editor/src/main/res/values/themes.xml:
+https://issuetracker.google.com/issues/326356902
+
+🟥https://github.com/manabu-nakamura/app/blob/master/editor/src/main/res/values/themes.xml:
 - `android:enforceNavigationBarContrast`
 ```xml
 <style name="Theme.App" parent="Theme.Material3.DynamicColors.DayNight.NoActionBar">
@@ -27,9 +38,9 @@ https://github.com/manabu-nakamura/app/blob/master/editor/src/main/res/values/th
     <item name="android:navigationBarColor">@android:color/transparent</item>
 </style>
 ```
-`android:enforceNavigationBarContrast` is `false` and not:
+<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s9.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%">
 
-<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s9.png" width="20%">
+x->`<item name="android:enforceNavigationBarContrast">false</item>`
 
 - `paddingBottomSystemWindowInsets`
 ```xml
@@ -46,9 +57,9 @@ https://github.com/manabu-nakamura/app/blob/master/editor/src/main/res/values/th
     <item name="paddingBottomSystemWindowInsets">false</item>
 </style>
 ```
-`paddingBottomSystemWindowInsets` is `false` and not:
+<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s6.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s5.png" width="20%">
 
-<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s5.png" width="20%"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s6.png" width="20%">
+x->`<item name="paddingBottomSystemWindowInsets">false</item>`
 
 - `android:navigationBarColor`
 ```xml
@@ -60,9 +71,9 @@ https://github.com/manabu-nakamura/app/blob/master/editor/src/main/res/values/th
     <item name="android:navigationBarColor">@android:color/transparent</item>
 </style>
 ```
-`android:navigationBarColor` is `@android:color/transparent` and not:
+<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s7.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%">
 
-<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s7.png" width="20%">
+x->`<item name="android:navigationBarColor">@android:color/transparent</item>`
 
 https://github.com/material-components/material-components-android/blob/master/docs/components/BottomSheet.md#handling-insets-and-fullscreen
 
@@ -77,6 +88,6 @@ https://github.com/material-components/material-components-android/blob/master/d
     <item name="android:windowLightNavigationBar">?isLightTheme</item>
 </style>
 ```
-`android:windowLightNavigationBar` is `?isLightTheme` and not:
+<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s8.png" width="20%">-><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%">
 
-<img src="https://github.com/manabu-nakamura/app/blob/master/docs/s2.png" width="20%"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s8.png" width="20%">
+x->`<item name="android:windowLightNavigationBar">?isLightTheme</item>`
