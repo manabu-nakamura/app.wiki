@@ -1,5 +1,5 @@
 > [!CAUTION]
-> The screenshots were taken on Android 13.
+> The screenshots were taken on Android Emulator (Android 13).
 >
 > https://issuetracker.google.com/issues/295296005
 > 
@@ -20,9 +20,9 @@ if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
     getWindow().setNavigationBarContrastEnforced(false);
 }
 ```
-<a href="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png" width="20%"></a>-><a href="https://github.com/manabu-nakamura/app/blob/master/docs/s1.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s1.png" width="20%"></a>
+<a href="https://github.com/manabu-nakamura/app/blob/master/docs/s11.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s11.png" width="20%"></a>-><a href="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s10.png" width="20%"></a>-><a href="https://github.com/manabu-nakamura/app/blob/master/docs/s1.png"><img src="https://github.com/manabu-nakamura/app/blob/master/docs/s1.png" width="20%"></a>
 
-x->`getWindow().setNavigationBarContrastEnforced(false)`
+x->`EdgeToEdge.enable(this)`->`getWindow().setNavigationBarContrastEnforced(false)`
 
 https://issuetracker.google.com/issues/326356902
 
